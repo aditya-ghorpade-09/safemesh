@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.SafeMesh" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@drawable/launch_screen</item>
+        <item name="android:statusBarColor">#FFF00016</item>
+        <item name="android:navigationBarColor">#FFF00016</item>
+    </style>
+</resources>

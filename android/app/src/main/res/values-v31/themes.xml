@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.SafeMesh" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@drawable/launch_screen</item>
+        <item name="android:statusBarColor">#FFF00016</item>
+        <item name="android:navigationBarColor">#FFF00016</item>
+        <item name="android:windowSplashScreenBackground">#FFF4F7FA</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/avd_splash_shield</item>
+        <item name="android:windowSplashScreenAnimationDuration">350</item>
+        <item name="android:windowSplashScreenBrandingImage">@drawable/ic_safemesh_wordmark</item>
+    </style>
+</resources>

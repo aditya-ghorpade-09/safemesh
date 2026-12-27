@@ -1,0 +1,27 @@
+# Environment variables & local overrides
+.env
+.env.*
+*.local
+!.env.example
+
+# Dependencies & build outputs
+node_modules/
+dist/
+.vite/
+.vercel/
+*.tsbuildinfo
+*.log
+
+# Keys, certificates & keystores
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.crt
+*.cer
+
+# OS artifacts
+.DS_Store
+Thumbs.db

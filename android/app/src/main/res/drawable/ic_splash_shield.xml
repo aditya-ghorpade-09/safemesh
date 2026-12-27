@@ -1,0 +1,32 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="288dp"
+    android:height="288dp"
+    android:viewportWidth="288"
+    android:viewportHeight="288">
+    <group
+        android:name="shield_group"
+        android:pivotX="144"
+        android:pivotY="144">
+        <path
+            android:name="badge_circle"
+            android:fillColor="#FFE60209"
+            android:pathData="M144,70 A74,74 0 1,1 143.99,70 Z" />
+        <path
+            android:name="shield_outline"
+            android:fillColor="#FFFFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M 144.00,91.52 L 188.28,109.56 L 188.28,150.56 C 188.28,175.98 164.50,193.20 144.00,201.40 C 123.50,193.20 99.72,175.98 99.72,150.56 L 99.72,109.56 Z M 144.00,99.67 L 180.74,116.50 L 180.74,150.56 C 180.74,173.72 160.73,186.41 144.00,192.72 C 127.27,186.41 107.26,173.72 107.26,150.56 L 107.26,116.50 Z" />
+        <path
+            android:name="heart_fill"
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M 144.00,130.88 C 139.08,120.22 117.76,121.86 118.58,139.90 C 119.40,153.02 134.16,161.22 144.00,168.60 C 153.84,161.22 168.60,153.02 169.42,139.90 C 170.24,121.86 148.92,120.22 144.00,130.88 Z" />
+        <path
+            android:name="ecg_pulse"
+            android:fillColor="#00000000"
+            android:strokeColor="#FFE60209"
+            android:strokeWidth="4.26"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M 123.09,144.00 L 132.52,144.00 L 136.21,149.33 L 141.54,132.11 L 147.28,157.12 L 151.79,139.49 L 155.07,144.00 L 164.91,144.00" />
+    </group>
+</vector>

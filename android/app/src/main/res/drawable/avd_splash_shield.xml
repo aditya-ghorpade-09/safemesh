@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/ic_splash_shield">
+    <target
+        android:name="shield_group"
+        android:animation="@animator/splash_scale_x" />
+    <target
+        android:name="shield_group"
+        android:animation="@animator/splash_scale_y" />
+    <target
+        android:name="badge_circle"
+        android:animation="@animator/splash_alpha" />
+    <target
+        android:name="shield_outline"
+        android:animation="@animator/splash_alpha" />
+    <target
+        android:name="heart_fill"
+        android:animation="@animator/splash_alpha" />
+    <target
+        android:name="ecg_pulse"
+        android:animation="@animator/splash_stroke_alpha" />
+</animated-vector>

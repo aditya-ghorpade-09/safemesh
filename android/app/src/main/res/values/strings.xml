@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">SafeMesh</string>
+    <string name="fcm_channel_name">SafeMesh SOS Alerts</string>
+    <string name="fcm_channel_description">High-priority emergency SOS alerts from SafeMesh</string>
+    <string name="safe_timer_channel_name">SafeMesh Safe Timer</string>
+    <string name="safe_timer_channel_description">Silent background status for Safe Timer countdown and PIN cancellation window</string>
+    <string name="sos_live_tracking_channel_name">SafeMesh Live SOS Location</string>
+    <string name="sos_live_tracking_channel_description">Ongoing silent indicator while sharing live location during an active SOS</string>
+    <string name="motion_detection_channel_name">SafeMesh Motion Detection</string>
+    <string name="motion_detection_channel_description">Silent ongoing notification while accelerometer snatch detection is enabled</string>
+    <string name="snatch_countdown_channel_name">SafeMesh Snatch Alert Countdown</string>
+    <string name="snatch_countdown_channel_description">High-priority 5-second countdown alert when suspected phone snatching is detected</string>
+</resources>

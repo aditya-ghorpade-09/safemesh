@@ -1,0 +1,59 @@
+﻿# Environment variables and local secrets
+.env
+.env.*
+*.env
+*.local
+!.env.example
+
+# Credentials, certificates and signing keys
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.crt
+*.cer
+*.dpapi
+keystore.properties
+android/keystore.properties
+google-services.json
+google-services*.json
+firebase-service-account*.json
+
+# Supabase local state
+supabase/.branches/
+supabase/.temp/
+
+# Android and Gradle
+android/.gradle/
+android/.kotlin/
+android/build/
+android/*/build/
+android/local.properties
+android/captures/
+android/app/release/
+*.iml
+*.apk
+*.aab
+
+# Dashboard and frontend
+node_modules/
+dist/
+.vite/
+.vercel/
+*.tsbuildinfo
+
+# Logs and Python caches
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+__pycache__/
+*.py[cod]
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
